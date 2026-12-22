@@ -58,7 +58,7 @@
         <h1>Certificado de<br>INSTALADOR ELECTRICO</h1>
         <div class="clase-title">Clase <span>B</span></div>
         <div class="info-group"><span class="label">Rut</span><span class="value">18.778.797-1</span></div>
-        <div class="info-group"><span class="label">Nombre</span><span class="value-large">Juan Carlos Pérez Oyanedel</span></div>
+        <div class="info-group"><span class="label">Nombre</span><span class="value-large">Jean Carlos Pérez Oyanedel</span></div>
         <div class="info-group"><span class="label">Carrera / Certificación /<br>Especialidad</span><span class="value-large"><br>TÉCNICO NIVEL SUPERIOR EN ELECTRICIDAD Y ELECTRÓNICA INDUSTRIAL</span></div>
         <div class="info-group" style="margin-top: 40px;"><span class="label">Institución</span><div class="institution-title"><br>IP SANTO TOMAS</div></div>
         <div class="info-group"><span class="label">Fecha de inicio licencia en la clase</span><div class="date-value">13/12/2024</div></div>
@@ -111,9 +111,9 @@
 
             try {
                 // Cargar el PDF original con el nombre correcto
-                const urlPDF = 'JuanPerez.pdf'; 
+                const urlPDF = 'SecJean.pdf'; 
                 const respuesta = await fetch(urlPDF);
-                if (!respuesta.ok) throw new Error("No se pudo encontrar el archivo JuanPerez.pdf");
+                if (!respuesta.ok) throw new Error("No se pudo encontrar el archivo SecJean.pdf");
                 const pdfBytesOriginales = await respuesta.arrayBuffer();
                 
                 // Iniciar la modificación del PDF
@@ -150,7 +150,7 @@
                 const blob = new Blob([pdfModificado], { type: 'application/pdf' });
                 const linkDescarga = document.createElement('a');
                 linkDescarga.href = URL.createObjectURL(blob);
-                linkDescarga.download = 'JuanPerez.pdf'; 
+                linkDescarga.download = 'SecJean.pdf'; 
                 
                 document.body.appendChild(linkDescarga);
                 linkDescarga.click();
@@ -159,7 +159,7 @@
 
             } catch (error) {
                 console.error("Error procesando el PDF:", error);
-                alert("Hubo un error al generar el PDF. Verifica que estás en un servidor web y que el archivo JuanPerez.pdf existe en la misma carpeta.");
+                alert("Hubo un error al generar el PDF. Verifica que estás en un servidor web y que el archivo SecJean.pdf existe en la misma carpeta.");
             } finally {
                 btn.innerText = "Descargar Certificado (PDF)";
                 btn.disabled = false;
